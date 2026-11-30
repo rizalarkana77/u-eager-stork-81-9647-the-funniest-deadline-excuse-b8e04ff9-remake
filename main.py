@@ -3,7 +3,7 @@
 
 import os
 
-# One line, 1-120 chars: the agent finished early, then second-guessed itself for days.
+# Gate: one line, 1-120 chars. Joke: finished early, then the agent second-guessed itself.
 EXCUSE = "I finished early — then my AI agent spent 3 days peer-reviewing its own confidence."
 
 
